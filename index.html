@@ -1,0 +1,206 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Calculate your JSS University Semester CGPA instantly with this dark-mode enabled calculator. Supports Internal/External split marks.">
+    <meta name="theme-color" content="#111827">
+    <link rel="icon" type="image/png" href="logo.png">
+    <title>Academic CGPA Calculator</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <div class="logo-container">
+            <img src="logo.png" alt="JSS University Logo" class="university-logo" width="80" height="80">
+        </div>
+        <header class="header">
+            <h1>CGPA Calculator</h1>
+            <p>Calculate your semester Grade Point Average instantly</p>
+            <p class="credits">Made by Sarthak Singh (1st Year)</p>
+        </header>
+
+        <main class="main-content">
+            <section class="card input-section">
+                <div class="table-container">
+                    <table id="marksTable">
+                        <thead>
+                            <tr>
+                                <th>Subject</th>
+                                <th>Internal (40)</th>
+                                <th>External (60)</th>
+                                <th>Total (100)</th>
+                                <th>Credits</th>
+                                <th>Grade</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <!-- 1. Maths -->
+                            <tr class="subject-row">
+                                <td data-label="Subject"><span class="subject-name">Maths</span></td>
+                                <td data-label="Internal (40)"><input type="number" class="input-internal" min="0"
+                                        max="40" placeholder="0-40">
+                                </td>
+                                <td data-label="External (60)"><input type="number" class="input-external" min="0"
+                                        max="60" placeholder="0-60">
+                                </td>
+                                <td data-label="Total (100)" class="total-cell">-</td>
+                                <td data-label="Credits">
+                                    <select class="input-credits">
+                                        <option value="4" selected>4</option>
+                                        <option value="3">3</option>
+                                        <option value="2">2</option>
+                                        <option value="1">1</option>
+                                    </select>
+                                </td>
+                                <td data-label="Grade" class="grade-cell">-</td>
+                            </tr>
+
+                            <!-- 2. Physics -->
+                            <tr class="subject-row">
+                                <td data-label="Subject"><span class="subject-name">Physics</span></td>
+                                <td data-label="Internal (40)"><input type="number" class="input-internal" min="0"
+                                        max="40" placeholder="0-40">
+                                </td>
+                                <td data-label="External (60)"><input type="number" class="input-external" min="0"
+                                        max="60" placeholder="0-60">
+                                </td>
+                                <td data-label="Total (100)" class="total-cell">-</td>
+                                <td data-label="Credits">
+                                    <select class="input-credits">
+                                        <option value="4" selected>4</option>
+                                        <option value="3">3</option>
+                                        <option value="2">2</option>
+                                        <option value="1">1</option>
+                                    </select>
+                                </td>
+                                <td data-label="Grade" class="grade-cell">-</td>
+                            </tr>
+
+                            <!-- 3. CTPS -->
+                            <tr class="subject-row">
+                                <td data-label="Subject"><span class="subject-name">CTPS</span></td>
+                                <td data-label="Internal (40)"><input type="number" class="input-internal" min="0"
+                                        max="40" placeholder="0-40">
+                                </td>
+                                <td data-label="External (60)"><input type="number" class="input-external" min="0"
+                                        max="60" placeholder="0-60">
+                                </td>
+                                <td data-label="Total (100)" class="total-cell">-</td>
+                                <td data-label="Credits">
+                                    <select class="input-credits">
+                                        <option value="4" selected>4</option>
+                                        <option value="3">3</option>
+                                        <option value="2">2</option>
+                                        <option value="1">1</option>
+                                    </select>
+                                </td>
+                                <td data-label="Grade" class="grade-cell">-</td>
+                            </tr>
+
+                            <!-- 4. Electrical -->
+                            <tr class="subject-row">
+                                <td data-label="Subject"><span class="subject-name">Electrical</span></td>
+                                <td data-label="Internal (40)"><input type="number" class="input-internal" min="0"
+                                        max="40" placeholder="0-40">
+                                </td>
+                                <td data-label="External (60)"><input type="number" class="input-external" min="0"
+                                        max="60" placeholder="0-60">
+                                </td>
+                                <td data-label="Total (100)" class="total-cell">-</td>
+                                <td data-label="Credits">
+                                    <select class="input-credits">
+                                        <option value="4">4</option>
+                                        <option value="3" selected>3</option>
+                                        <option value="2">2</option>
+                                        <option value="1">1</option>
+                                    </select>
+                                </td>
+                                <td data-label="Grade" class="grade-cell">-</td>
+                            </tr>
+
+                            <!-- 5. Mechanical -->
+                            <tr class="subject-row">
+                                <td data-label="Subject"><span class="subject-name">Mechanical</span></td>
+                                <td data-label="Internal (40)"><input type="number" class="input-internal" min="0"
+                                        max="40" placeholder="0-40">
+                                </td>
+                                <td data-label="External (60)"><input type="number" class="input-external" min="0"
+                                        max="60" placeholder="0-60">
+                                </td>
+                                <td data-label="Total (100)" class="total-cell">-</td>
+                                <td data-label="Credits">
+                                    <select class="input-credits">
+                                        <option value="4">4</option>
+                                        <option value="3" selected>3</option>
+                                        <option value="2">2</option>
+                                        <option value="1">1</option>
+                                    </select>
+                                </td>
+                                <td data-label="Grade" class="grade-cell">-</td>
+                            </tr>
+
+                            <!-- 6. English (Exception) -->
+                            <tr class="subject-row special-row">
+                                <td data-label="Subject"><span class="subject-name">English</span></td>
+                                <!-- Merging cells or just using one input -->
+                                <td colspan="2" data-label="Full Marks (100)"><input type="number"
+                                        class="input-marks-full" min="0" max="100" placeholder="Full Marks out of 100"
+                                        style="width: 100%;"></td>
+                                <td data-label="Total (100)" class="total-cell">-</td> <!-- Will mirror the input -->
+                                <td data-label="Credits">
+                                    <select class="input-credits">
+                                        <option value="4">4</option>
+                                        <option value="3">3</option>
+                                        <option value="2">2</option>
+                                        <option value="1" selected>1</option>
+                                    </select>
+                                </td>
+                                <td data-label="Grade" class="grade-cell">-</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+
+                <div class="actions">
+                    <button id="resetBtn" class="btn btn-secondary">Reset</button>
+                    <button id="calculateBtn" class="btn btn-primary">Calculate CGPA</button>
+                </div>
+                <div id="error-msg" class="error-msg hidden">Please check your marks. Internal (max 40) + External (max
+                    60).</div>
+            </section>
+
+            <section class="card summary-section hidden" id="summaryCard">
+                <h2>Result Summary</h2>
+                <div class="summary-grid">
+                    <div class="summary-item">
+                        <span class="label">Total Credits</span>
+                        <span class="value" id="totalCredits">0</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Total Grade Points</span>
+                        <span class="value" id="totalPoints">0</span>
+                    </div>
+                    <div class="summary-item highlight">
+                        <span class="label">Your CGPA</span>
+                        <span class="value cgpa-value" id="finalCGPA">0.00</span>
+                    </div>
+                    <div class="summary-item">
+                        <span class="label">Percentage</span>
+                        <span class="value" id="percentageEquiv">0%</span>
+                    </div>
+                </div>
+                <div class="status-badge" id="performanceStatus">Excellent</div>
+            </section>
+        </main>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+
+</html>
